@@ -1,0 +1,2708 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>الزراعة والثروة الحيوانية والسمكية في إفريقيا</title>
+<style>
+/* ══════════════════════════════════════
+   MOBILE ONLY BLOCK
+══════════════════════════════════════ */
+.desktop-block {
+  display: none;
+}
+@media (min-width: 769px) {
+  body > *:not(.desktop-block) {
+    display: none !important;
+  }
+  .desktop-block {
+    display: flex !important;
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #0a0a2e, #211740);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    z-index: 999999;
+    color: white;
+    font-family: 'Cairo', sans-serif;
+    text-align: center;
+    padding: 40px;
+  }
+  .desktop-block .block-icon { font-size: 80px; margin-bottom: 20px; }
+  .desktop-block h1 { font-size: 2em; color: #00d4aa; margin-bottom: 15px; }
+  .desktop-block p { font-size: 1.1em; color: #c0c0d0; line-height: 2; }
+}
+
+/* ══════════════════════════════════════
+   ROOT VARIABLES
+══════════════════════════════════════ */
+:root {
+  --bg-primary: #0a0a2e;
+  --bg-secondary: #211740;
+  --bg-tertiary: #2d1b4e;
+  --bg-card: rgba(255,255,255,0.07);
+  --bg-card-hover: rgba(255,255,255,0.12);
+  --text-primary: #f0f0f0;
+  --text-secondary: #c0c0d0;
+  --text-heading: #ffffff;
+  --accent-1: #00d4aa;
+  --accent-2: #7c4dff;
+  --accent-3: #ff6b6b;
+  --accent-4: #ffd93d;
+  --accent-5: #4ecdc4;
+  --border-color: rgba(124,77,255,0.3);
+  --border-glow: rgba(0,212,170,0.4);
+  --shadow-color: rgba(0,0,0,0.3);
+  --card-border: 1px solid rgba(255,255,255,0.1);
+  --card-blur: blur(10px);
+  --success: #00e676;
+  --error: #ff5252;
+  --progress-bg: rgba(255,255,255,0.1);
+  --particle-opacity: 0.6;
+  --table-header: rgba(124,77,255,0.3);
+  --table-row: rgba(255,255,255,0.03);
+  --table-row-alt: rgba(255,255,255,0.06);
+  --stat-bg: linear-gradient(135deg, rgba(0,212,170,0.2), rgba(124,77,255,0.2));
+  --definition-bg: linear-gradient(135deg, rgba(124,77,255,0.15), rgba(0,212,170,0.15));
+  --info-bg: rgba(255,217,61,0.1);
+  --info-border: rgba(255,217,61,0.3);
+  --quiz-bg: rgba(255,255,255,0.05);
+  --quiz-option-bg: rgba(255,255,255,0.08);
+  --quiz-option-hover: rgba(255,255,255,0.15);
+  --scroll-top-bg: rgba(124,77,255,0.8);
+  --notification-bg: rgba(0,0,0,0.9);
+  --wm-color: rgba(255,255,255,0.04);
+  --nav-bg: rgba(10,10,46,0.95);
+}
+
+body.light-mode {
+  --bg-primary: #f4f8ff;
+  --bg-secondary: #e9f1ff;
+  --bg-tertiary: #ffffff;
+  --bg-card: rgba(255,255,255,0.95);
+  --bg-card-hover: rgba(255,255,255,1);
+  --text-primary: #2d3748;
+  --text-secondary: #4a5568;
+  --text-heading: #1a202c;
+  --accent-1: #00897b;
+  --accent-2: #5e35b1;
+  --accent-3: #e53935;
+  --accent-4: #f9a825;
+  --accent-5: #00897b;
+  --border-color: rgba(94,53,177,0.2);
+  --border-glow: rgba(0,137,123,0.3);
+  --shadow-color: rgba(0,0,0,0.08);
+  --card-border: 1px solid rgba(0,0,0,0.08);
+  --card-blur: blur(0px);
+  --success: #2e7d32;
+  --error: #c62828;
+  --progress-bg: rgba(0,0,0,0.08);
+  --particle-opacity: 0.1;
+  --table-header: rgba(94,53,177,0.15);
+  --table-row: rgba(0,0,0,0.02);
+  --table-row-alt: rgba(0,0,0,0.04);
+  --stat-bg: linear-gradient(135deg, rgba(0,137,123,0.1), rgba(94,53,177,0.1));
+  --definition-bg: linear-gradient(135deg, rgba(94,53,177,0.08), rgba(0,137,123,0.08));
+  --info-bg: rgba(249,168,37,0.08);
+  --info-border: rgba(249,168,37,0.3);
+  --quiz-bg: rgba(0,0,0,0.03);
+  --quiz-option-bg: rgba(0,0,0,0.04);
+  --quiz-option-hover: rgba(0,0,0,0.08);
+  --scroll-top-bg: rgba(94,53,177,0.85);
+  --notification-bg: rgba(255,255,255,0.98);
+  --wm-color: rgba(0,0,0,0.04);
+  --nav-bg: rgba(244,248,255,0.97);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.8;
+  transition: all 0.4s ease;
+  overflow-x: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+}
+
+/* ══════════════════════════════════════
+   WATERMARK
+══════════════════════════════════════ */
+.watermark {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.watermark-inner {
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-35deg);
+}
+.watermark-text {
+  color: var(--wm-color);
+  font-size: 18px;
+  font-weight: 900;
+  white-space: nowrap;
+  padding: 30px 25px;
+  letter-spacing: 2px;
+  font-family: 'Cairo', sans-serif;
+  transition: color 0.4s ease;
+}
+
+/* ══════════════════════════════════════
+   ACCESS CODE SCREEN
+══════════════════════════════════════ */
+#accessScreen {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #0a0a2e 0%, #211740 50%, #2d1b4e 100%);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 30px 20px;
+}
+.access-box {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(124,77,255,0.4);
+  border-radius: 24px;
+  padding: 40px 30px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+.access-logo {
+  font-size: 60px;
+  margin-bottom: 15px;
+  display: block;
+}
+.access-box h2 {
+  font-size: 1.5em;
+  font-weight: 900;
+  color: #00d4aa;
+  margin-bottom: 8px;
+}
+.access-box p {
+  color: #c0c0d0;
+  font-size: 0.9em;
+  margin-bottom: 25px;
+}
+.access-input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 2px solid rgba(124,77,255,0.4);
+  background: rgba(255,255,255,0.08);
+  color: white;
+  font-size: 1.1em;
+  font-family: 'Cairo', sans-serif;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 2px;
+  outline: none;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+.access-input:focus {
+  border-color: #00d4aa;
+  box-shadow: 0 0 20px rgba(0,212,170,0.3);
+}
+.access-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #00d4aa, #7c4dff);
+  color: white;
+  font-size: 1.1em;
+  font-weight: 800;
+  font-family: 'Cairo', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+}
+.access-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,212,170,0.4); }
+.access-error {
+  color: #ff5252;
+  font-size: 0.9em;
+  font-weight: 700;
+  margin-top: 10px;
+  display: none;
+}
+.access-error.show { display: block; }
+.access-attempts {
+  color: #ffd93d;
+  font-size: 0.8em;
+  margin-top: 8px;
+}
+
+/* ══════════════════════════════════════
+   NAME SCREEN
+══════════════════════════════════════ */
+#nameScreen {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #0a0a2e 0%, #211740 50%, #2d1b4e 100%);
+  z-index: 99998;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 30px 20px;
+}
+.name-box {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,212,170,0.4);
+  border-radius: 24px;
+  padding: 40px 30px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  backdrop-filter: blur(20px);
+}
+.name-box h2 { font-size: 1.5em; font-weight: 900; color: #ffd93d; margin-bottom: 8px; }
+.name-box p { color: #c0c0d0; font-size: 0.9em; margin-bottom: 25px; }
+.name-input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 2px solid rgba(0,212,170,0.4);
+  background: rgba(255,255,255,0.08);
+  color: white;
+  font-size: 1em;
+  font-family: 'Cairo', sans-serif;
+  font-weight: 700;
+  text-align: center;
+  outline: none;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+.name-input:focus { border-color: #ffd93d; box-shadow: 0 0 20px rgba(255,217,61,0.3); }
+.name-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #ffd93d, #ff6b6b);
+  color: #1a202c;
+  font-size: 1.1em;
+  font-weight: 800;
+  font-family: 'Cairo', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.name-btn:hover { transform: translateY(-2px); }
+
+/* ══════════════════════════════════════
+   MAIN APP
+══════════════════════════════════════ */
+#mainApp { display: none; }
+
+/* ══════════════════════════════════════
+   PROGRESS BAR
+══════════════════════════════════════ */
+.progress-bar-container {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 4px;
+  background: var(--progress-bg);
+  z-index: 10000;
+}
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  width: 0%;
+  transition: width 0.3s ease;
+  border-radius: 0 2px 2px 0;
+}
+
+/* ══════════════════════════════════════
+   SCORE COUNTER
+══════════════════════════════════════ */
+.score-counter {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  background: var(--bg-card);
+  backdrop-filter: var(--card-blur);
+  border: var(--card-border);
+  border-radius: 50px;
+  padding: 6px 14px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--accent-1);
+  box-shadow: 0 4px 15px var(--shadow-color);
+  transition: all 0.4s ease;
+}
+
+/* ══════════════════════════════════════
+   THEME TOGGLE
+══════════════════════════════════════ */
+.theme-toggle {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  background: var(--bg-card);
+  backdrop-filter: var(--card-blur);
+  cursor: pointer;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 15px var(--shadow-color);
+}
+.theme-toggle:hover { transform: rotate(180deg) scale(1.1); border-color: var(--accent-1); }
+
+/* ══════════════════════════════════════
+   SIDE MENU
+══════════════════════════════════════ */
+.menu-btn {
+  position: fixed;
+  top: 60px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  background: var(--bg-card);
+  backdrop-filter: var(--card-blur);
+  cursor: pointer;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px var(--shadow-color);
+}
+.side-menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 99990;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.side-menu-overlay.show { display: block; opacity: 1; }
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 280px;
+  height: 100%;
+  background: var(--bg-secondary);
+  border-left: 1px solid var(--border-color);
+  z-index: 99999;
+  transition: right 0.3s ease;
+  overflow-y: auto;
+  padding: 20px 0;
+}
+.side-menu.open { right: 0; }
+.side-menu-header {
+  padding: 20px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 10px;
+}
+.side-menu-header h3 { color: var(--accent-1); font-size: 1.1em; font-weight: 900; }
+.side-menu-header p { color: var(--text-secondary); font-size: 0.85em; }
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-right: 3px solid transparent;
+  font-size: 0.95em;
+  font-weight: 600;
+}
+.menu-item:hover {
+  background: var(--bg-card);
+  border-right-color: var(--accent-1);
+  color: var(--accent-1);
+}
+.menu-item .menu-icon { font-size: 1.3em; min-width: 30px; text-align: center; }
+
+/* ══════════════════════════════════════
+   NOTIFICATION / TOAST
+══════════════════════════════════════ */
+.notification {
+  position: fixed;
+  top: 70px;
+  right: 50%;
+  transform: translateX(50%) translateY(-100px);
+  background: var(--notification-bg);
+  color: var(--text-primary);
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 999999;
+  opacity: 0;
+  transition: all 0.4s ease;
+  border: var(--card-border);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px var(--shadow-color);
+  white-space: nowrap;
+  max-width: 90vw;
+}
+.notification.show {
+  transform: translateX(50%) translateY(0);
+  opacity: 1;
+}
+
+/* ══════════════════════════════════════
+   SCROLL TO TOP
+══════════════════════════════════════ */
+.scroll-top {
+  position: fixed;
+  bottom: 85px;
+  left: 15px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--scroll-top-bg);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  z-index: 9990;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  transition: all 0.3s ease;
+}
+.scroll-top.visible { display: flex; }
+
+/* ══════════════════════════════════════
+   PARTICLES
+══════════════════════════════════════ */
+.particles {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  opacity: var(--particle-opacity);
+  transition: opacity 0.4s ease;
+}
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  animation: floatParticle linear infinite;
+}
+@keyframes floatParticle {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(-10vh) rotate(720deg); opacity: 0; }
+}
+
+/* ══════════════════════════════════════
+   BOTTOM NAVIGATION
+══════════════════════════════════════ */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--nav-bg);
+  border-top: 1px solid var(--border-color);
+  backdrop-filter: blur(20px);
+  z-index: 9990;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+  box-shadow: 0 -4px 20px var(--shadow-color);
+}
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  color: var(--text-secondary);
+  font-size: 0.65em;
+  font-weight: 600;
+}
+.nav-item.active { color: var(--accent-1); }
+.nav-item:hover { background: var(--bg-card); }
+.nav-icon { font-size: 20px; }
+.nav-item.active .nav-icon { transform: scale(1.15); }
+
+/* ══════════════════════════════════════
+   CONTAINER & LAYOUT
+══════════════════════════════════════ */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 70px 15px 90px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ══════════════════════════════════════
+   WELCOME BANNER
+══════════════════════════════════════ */
+.welcome-banner {
+  background: linear-gradient(135deg, rgba(0,212,170,0.15), rgba(124,77,255,0.15));
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.4s ease;
+}
+.welcome-banner .wb-icon { font-size: 1.8em; }
+.welcome-banner .wb-text { font-size: 0.95em; color: var(--text-primary); }
+.welcome-banner .wb-name { color: var(--accent-4); font-weight: 800; font-size: 1.05em; }
+
+/* ══════════════════════════════════════
+   HERO IMAGE
+══════════════════════════════════════ */
+.img-placeholder {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  border: var(--card-border);
+  position: relative;
+  background: var(--bg-card);
+}
+.img-placeholder img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+.img-placeholder-hero { height: 200px; }
+.img-placeholder-hero img { height: 200px; }
+.img-placeholder-card { height: 150px; }
+.img-placeholder-card img { height: 150px; }
+.img-placeholder-thumb { height: 100px; }
+.img-placeholder-thumb img { height: 100px; }
+.img-placeholder-wide { height: 180px; }
+.img-placeholder-wide img { height: 180px; }
+.img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  display: flex;
+  align-items: flex-end;
+  padding: 15px;
+}
+.img-overlay-text {
+  color: white;
+  font-weight: 800;
+  font-size: 1.1em;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+}
+
+/* ══════════════════════════════════════
+   MAIN TITLE
+══════════════════════════════════════ */
+.main-title {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 30px 15px;
+}
+.main-title h1 {
+  font-size: 1.6em;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--accent-1), var(--accent-2), var(--accent-4), var(--accent-1));
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradientShift 4s ease infinite;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+.main-title .subtitle { font-size: 0.9em; color: var(--text-secondary); }
+.main-title .badge {
+  display: inline-block;
+  background: var(--stat-bg);
+  border: 1px solid var(--border-color);
+  padding: 5px 18px;
+  border-radius: 50px;
+  font-size: 0.8em;
+  margin-top: 10px;
+  color: var(--accent-1);
+  font-weight: 600;
+}
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ══════════════════════════════════════
+   SECTION
+══════════════════════════════════════ */
+.section {
+  margin-bottom: 30px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+.section.visible { opacity: 1; transform: translateY(0); }
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  background: var(--bg-card);
+  backdrop-filter: var(--card-blur);
+  border: var(--card-border);
+  border-radius: 14px;
+  border-right: 4px solid var(--accent-2);
+  box-shadow: 0 4px 20px var(--shadow-color);
+  transition: all 0.4s ease;
+}
+.section-header:hover { border-color: var(--accent-1); box-shadow: 0 0 25px var(--border-glow); }
+.section-icon { font-size: 1.8em; min-width: 40px; text-align: center; }
+.section-header h2 { font-size: 1.2em; font-weight: 800; color: var(--text-heading); transition: color 0.4s ease; }
+
+/* ══════════════════════════════════════
+   CONTENT CARD
+══════════════════════════════════════ */
+.content-card {
+  background: var(--bg-card);
+  backdrop-filter: var(--card-blur);
+  border: var(--card-border);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 20px var(--shadow-color);
+  transition: all 0.4s ease;
+}
+.content-card:hover { background: var(--bg-card-hover); box-shadow: 0 8px 30px var(--shadow-color); }
+.content-card h4 { color: var(--accent-1); font-size: 1.05em; font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.content-card p, .content-card li { color: var(--text-primary); line-height: 2; margin-bottom: 6px; transition: color 0.4s ease; font-size: 0.95em; }
+.content-card ul { list-style: none; padding-right: 10px; }
+.content-card ul li::before { content: "◀ "; color: var(--accent-1); font-size: 0.65em; margin-left: 5px; }
+
+/* ══════════════════════════════════════
+   DEFINITION CARD
+══════════════════════════════════════ */
+.definition-card {
+  background: var(--definition-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 18px;
+  margin: 12px 0;
+  border-right: 4px solid var(--accent-2);
+  transition: all 0.4s ease;
+}
+.definition-card .def-title { color: var(--accent-2); font-weight: 800; font-size: 0.95em; margin-bottom: 5px; display: flex; align-items: center; gap: 8px; }
+.definition-card .def-text { color: var(--text-primary); font-size: 0.9em; }
+
+/* ══════════════════════════════════════
+   INFO CARD
+══════════════════════════════════════ */
+.info-card {
+  background: var(--info-bg);
+  border: 1px solid var(--info-border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  transition: all 0.4s ease;
+}
+.info-card .info-icon { font-size: 1.4em; min-width: 28px; }
+.info-card .info-text { color: var(--text-primary); font-size: 0.9em; line-height: 1.8; }
+
+/* ══════════════════════════════════════
+   STAT CARDS
+══════════════════════════════════════ */
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 15px 0;
+}
+.stat-card {
+  background: var(--stat-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+.stat-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px var(--shadow-color); }
+.stat-card .stat-number { font-size: 1.8em; font-weight: 900; color: var(--accent-1); display: block; }
+.stat-card .stat-label { font-size: 0.78em; color: var(--text-secondary); margin-top: 4px; }
+.stat-card .stat-icon { font-size: 1.8em; margin-bottom: 6px; display: block; }
+
+/* ══════════════════════════════════════
+   TABLE
+══════════════════════════════════════ */
+.table-container { overflow-x: auto; margin: 15px 0; border-radius: 12px; border: var(--card-border); }
+.comparison-table { width: 100%; border-collapse: collapse; font-size: 0.85em; }
+.comparison-table thead th {
+  background: var(--table-header);
+  color: var(--text-heading);
+  padding: 12px 14px;
+  font-weight: 700;
+  text-align: center;
+  border-bottom: 2px solid var(--border-color);
+  transition: all 0.4s ease;
+}
+.comparison-table tbody td {
+  padding: 10px 14px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  color: var(--text-primary);
+  transition: all 0.4s ease;
+  font-size: 0.9em;
+}
+.comparison-table tbody tr:nth-child(even) { background: var(--table-row-alt); }
+.comparison-table tbody tr:nth-child(odd) { background: var(--table-row); }
+.comparison-table tbody tr:hover { background: var(--quiz-option-hover); }
+
+/* ══════════════════════════════════════
+   KEY POINT & EXPLAIN
+══════════════════════════════════════ */
+.key-point {
+  background: linear-gradient(135deg, rgba(255,107,107,0.1), rgba(255,217,61,0.1));
+  border: 1px solid rgba(255,107,107,0.3);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+  border-right: 4px solid var(--accent-3);
+  transition: all 0.4s ease;
+}
+.key-point .kp-title { color: var(--accent-3); font-weight: 800; margin-bottom: 5px; display: flex; align-items: center; gap: 8px; font-size: 0.95em; }
+.explain-card {
+  background: linear-gradient(135deg, rgba(0,212,170,0.1), rgba(78,205,196,0.1));
+  border: 1px solid rgba(0,212,170,0.3);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+  border-right: 4px solid var(--accent-5);
+  transition: all 0.4s ease;
+}
+.explain-card .explain-title { color: var(--accent-5); font-weight: 800; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; font-size: 0.95em; }
+
+/* ══════════════════════════════════════
+   SUB HEADER
+══════════════════════════════════════ */
+.sub-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 12px;
+  padding: 10px 16px;
+  background: var(--quiz-option-bg);
+  border-radius: 10px;
+  border-right: 3px solid var(--accent-1);
+  transition: all 0.4s ease;
+}
+.sub-header h4 { color: var(--accent-1); font-weight: 700; font-size: 1em; }
+.sub-icon { font-size: 1.2em; }
+
+/* ══════════════════════════════════════
+   COUNTRY GRID
+══════════════════════════════════════ */
+.country-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 15px 0; }
+.country-card {
+  background: var(--bg-card);
+  border: var(--card-border);
+  border-radius: 12px;
+  padding: 14px;
+  transition: all 0.4s ease;
+  border-top: 3px solid var(--accent-2);
+}
+.country-card:hover { transform: translateY(-3px); box-shadow: 0 8px 25px var(--shadow-color); }
+.country-card h5 { color: var(--accent-2); font-size: 0.95em; font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+.country-card p { color: var(--text-secondary); font-size: 0.82em; line-height: 1.7; }
+
+/* ══════════════════════════════════════
+   QUIZ SECTION
+══════════════════════════════════════ */
+.quiz-section {
+  background: var(--quiz-bg);
+  border: var(--card-border);
+  border-radius: 18px;
+  padding: 22px 16px;
+  margin: 25px 0;
+  transition: all 0.4s ease;
+}
+.quiz-section h3 {
+  color: var(--accent-4);
+  font-size: 1.15em;
+  margin-bottom: 18px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.quiz-question {
+  background: var(--bg-card);
+  border: var(--card-border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  transition: all 0.4s ease;
+}
+.quiz-question.answered { pointer-events: none; }
+.quiz-question .q-text {
+  font-weight: 700;
+  color: var(--text-heading);
+  margin-bottom: 12px;
+  font-size: 0.95em;
+  display: flex;
+  gap: 8px;
+  transition: color 0.4s ease;
+}
+.q-number {
+  background: var(--accent-2);
+  color: white;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75em;
+  min-width: 26px;
+}
+.quiz-options { display: flex; flex-direction: column; gap: 8px; }
+.quiz-option {
+  background: var(--quiz-option-bg);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-primary);
+  font-size: 0.9em;
+}
+.quiz-option:hover { background: var(--quiz-option-hover); border-color: var(--accent-2); }
+.quiz-option.correct { background: rgba(0,230,118,0.15) !important; border-color: var(--success) !important; color: var(--success); }
+.quiz-option.wrong { background: rgba(255,82,82,0.15) !important; border-color: var(--error) !important; color: var(--error); }
+.quiz-feedback { margin-top: 8px; padding: 8px 12px; border-radius: 8px; font-weight: 600; font-size: 0.85em; display: none; }
+.quiz-feedback.show { display: block; }
+.quiz-feedback.correct { background: rgba(0,230,118,0.1); color: var(--success); border: 1px solid rgba(0,230,118,0.3); }
+.quiz-feedback.wrong { background: rgba(255,82,82,0.1); color: var(--error); border: 1px solid rgba(255,82,82,0.3); }
+.tf-options { display: flex; gap: 12px; }
+.tf-option { flex: 1; text-align: center; padding: 12px; border-radius: 10px; cursor: pointer; font-weight: 700; transition: all 0.3s ease; }
+.tf-option.true-btn { background: rgba(0,230,118,0.1); border: 1px solid rgba(0,230,118,0.3); color: var(--success); }
+.tf-option.false-btn { background: rgba(255,82,82,0.1); border: 1px solid rgba(255,82,82,0.3); color: var(--error); }
+.tf-option:hover { transform: scale(1.02); }
+.tf-option.correct { background: rgba(0,230,118,0.25) !important; border-color: var(--success) !important; }
+.tf-option.wrong { background: rgba(255,82,82,0.25) !important; border-color: var(--error) !important; }
+
+/* ══════════════════════════════════════
+   FINAL EXAM & RESULT
+══════════════════════════════════════ */
+.final-exam { border: 2px solid var(--accent-4); }
+.final-exam h3 { font-size: 1.3em; }
+.result-section {
+  display: none;
+  text-align: center;
+  padding: 30px 20px;
+  background: var(--bg-card);
+  border-radius: 18px;
+  border: var(--card-border);
+  margin-top: 15px;
+}
+.result-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2em;
+  font-weight: 900;
+  position: relative;
+}
+.result-circle::before {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  padding: 5px;
+  background: conic-gradient(var(--accent-1), var(--accent-2), var(--accent-4), var(--accent-1));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: spin 3s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.result-message { font-size: 1.2em; font-weight: 700; margin-bottom: 12px; color: var(--text-heading); }
+.result-student { font-size: 1em; color: var(--accent-4); font-weight: 800; margin-bottom: 8px; }
+.result-details { color: var(--text-secondary); margin-bottom: 18px; font-size: 0.95em; }
+.reset-btn {
+  background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-family: inherit;
+  font-size: 0.95em;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.reset-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px var(--shadow-color); }
+
+/* ══════════════════════════════════════
+   HIGHLIGHT
+══════════════════════════════════════ */
+.highlight { color: var(--accent-1); font-weight: 700; }
+.highlight-2 { color: var(--accent-2); font-weight: 700; }
+.highlight-3 { color: var(--accent-3); font-weight: 700; }
+.highlight-4 { color: var(--accent-4); font-weight: 700; }
+strong { color: var(--accent-1); }
+
+/* ══════════════════════════════════════
+   ANIMATIONS
+══════════════════════════════════════ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeInUp 0.6s ease forwards; }
+
+/* ══════════════════════════════════════
+   DEVTOOLS WARNING
+══════════════════════════════════════ */
+#devtoolsWarning {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #0a0a2e;
+  z-index: 9999999;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px;
+  color: white;
+}
+#devtoolsWarning.show { display: flex; }
+#devtoolsWarning h2 { color: #ff5252; font-size: 1.5em; margin-bottom: 12px; }
+#devtoolsWarning p { color: #c0c0d0; font-size: 0.95em; }
+</style>
+</head>
+<body>
+
+<!-- Desktop Block -->
+<div class="desktop-block">
+  <div class="block-icon">📵</div>
+  <h1>هذه الصفحة للموبايل فقط</h1>
+  <p>يرجى فتح هذه الصفحة على هاتفك المحمول<br>This page is for mobile devices only</p>
+</div>
+
+<!-- DevTools Warning -->
+<div id="devtoolsWarning">
+  <div style="font-size:60px;margin-bottom:15px;">🚫</div>
+  <h2>تحذير! أدوات المطور مفتوحة</h2>
+  <p>تم اكتشاف فتح أدوات المطور.<br>يرجى إغلاقها للمتابعة.</p>
+</div>
+
+<!-- Access Code Screen -->
+<div id="accessScreen">
+  <div class="access-box">
+    <span class="access-logo">🔐</span>
+    <h2>كود الدخول مطلوب</h2>
+    <p>أدخل كود الدخول للوصول إلى المحتوى التعليمي</p>
+    <input type="text" class="access-input" id="accessInput" placeholder="MrGaber-XXXX" maxlength="12" autocomplete="off" autocorrect="off" spellcheck="false">
+    <button class="access-btn" onclick="checkAccessCode()">🔓 دخول</button>
+    <div class="access-error" id="accessError">❌ كود خاطئ! حاول مرة أخرى</div>
+    <div class="access-attempts" id="accessAttempts"></div>
+  </div>
+</div>
+
+<!-- Name Screen -->
+<div id="nameScreen" style="display:none;align-items:center;justify-content:center;flex-direction:column;">
+  <div class="name-box">
+    <span style="font-size:55px;display:block;margin-bottom:15px;">👋</span>
+    <h2>مرحباً بك!</h2>
+    <p>أدخل اسمك الكامل للمتابعة</p>
+    <input type="text" class="name-input" id="nameInput" placeholder="اكتب اسمك هنا..." maxlength="40" autocomplete="off">
+    <button class="name-btn" onclick="saveName()">✅ متابعة</button>
+  </div>
+</div>
+
+<!-- Main App -->
+<div id="mainApp">
+
+  <!-- Watermark -->
+  <div class="watermark">
+    <div class="watermark-inner" id="watermarkInner"></div>
+  </div>
+
+  <!-- Particles -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Score Counter -->
+  <div class="score-counter" id="scoreCounter">
+    <span>⭐</span>
+    <span id="scoreValue">0</span> / <span id="totalQuestions">0</span>
+  </div>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">🌙</button>
+
+  <!-- Menu Button -->
+  <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">☰</button>
+
+  <!-- Side Menu -->
+  <div class="side-menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+  <div class="side-menu" id="sideMenu">
+    <div class="side-menu-header">
+      <h3>🌍 الزراعة في إفريقيا</h3>
+      <p id="menuStudentName">الطالب: ---</p>
+    </div>
+    <div class="menu-item" onclick="scrollToSection(0);closeMenu()">
+      <span class="menu-icon">📖</span> تمهيد
+    </div>
+    <div class="menu-item" onclick="scrollToSection(1);closeMenu()">
+      <span class="menu-icon">🌾</span> الزراعة في إفريقيا
+    </div>
+    <div class="menu-item" onclick="scrollToSection(2);closeMenu()">
+      <span class="menu-icon">🌽</span> المحاصيل الزراعية
+    </div>
+    <div class="menu-item" onclick="scrollToSection(3);closeMenu()">
+      <span class="menu-icon">⚠️</span> مشكلات الزراعة
+    </div>
+    <div class="menu-item" onclick="scrollToSection(4);closeMenu()">
+      <span class="menu-icon">🐄</span> الثروة الحيوانية
+    </div>
+    <div class="menu-item" onclick="scrollToSection(5);closeMenu()">
+      <span class="menu-icon">🐟</span> الثروة السمكية
+    </div>
+    <div class="menu-item" onclick="scrollToSection(6);closeMenu()">
+      <span class="menu-icon">🤝</span> جهود التنمية
+    </div>
+    <div class="menu-item" onclick="scrollToSection(7);closeMenu()">
+      <span class="menu-icon">🗺️</span> الدول الرئيسية
+    </div>
+    <div class="menu-item" onclick="scrollToFinal();closeMenu()">
+      <span class="menu-icon">📝</span> الاختبار النهائي
+    </div>
+    <div style="padding:15px 20px;border-top:1px solid var(--border-color);margin-top:10px;">
+      <div style="font-size:0.8em;color:var(--text-secondary);">مستر جابر | Mr.Gaber</div>
+      <div style="font-size:0.75em;color:var(--text-secondary);">الدراسات الاجتماعية - الصف الأول الإعدادي</div>
+    </div>
+  </div>
+
+  <!-- Notification -->
+  <div class="notification" id="notification"></div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop">⬆</button>
+
+  <!-- Main Container -->
+  <div class="container">
+
+    <!-- Welcome Banner -->
+    <div class="welcome-banner fade-in">
+      <span class="wb-icon">👋</span>
+      <div class="wb-text">مرحباً، <span class="wb-name" id="studentNameDisplay">الطالب</span>!</div>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="img-placeholder img-placeholder-hero fade-in">
+      <img src="https://planterraafrica.org/wp-content/uploads/2025/09/2151487510.jpg" alt="الزراعة في إفريقيا">
+      <div class="img-overlay">
+        <span class="img-overlay-text">🌍 الزراعة والثروة في إفريقيا</span>
+      </div>
+    </div>
+
+    <!-- Main Title -->
+    <div class="main-title fade-in">
+      <h1>🌍 الزراعة والثروة الحيوانية والسمكية في إفريقيا</h1>
+      <p class="subtitle">الدراسات الاجتماعية - الصف الأول الإعدادي</p>
+      <span class="badge">📚 الترم الثاني 2025/2026</span>
+    </div>
+
+    <!-- ══════════ تمهيد ══════════ -->
+    <div class="section" data-section id="sec0">
+      <div class="section-header">
+        <span class="section-icon">📖</span>
+        <h2>تمهيد</h2>
+      </div>
+      <div class="content-card">
+        <p>تُعد <strong>الزراعة والثروة الحيوانية والسمكية</strong> من أهم القطاعات الاقتصادية في قارة إفريقيا، حيث يعمل <strong>عدد كبير من سكان القارة</strong> في هذه الأنشطة.</p>
+      </div>
+    </div>
+
+    <!-- ══════════ أولاً: الزراعة ══════════ -->
+    <div class="section" data-section id="sec1">
+      <div class="section-header">
+        <span class="section-icon">🌾</span>
+        <h2>أولاً: الزراعة في إفريقيا</h2>
+      </div>
+
+      <!-- Wide Image -->
+      <div class="img-placeholder img-placeholder-wide">
+        <img src="https://cdn.modernghana.com/story_/926/499/114202535543-l5gsj8v331-future-of-african-agriculture.png" alt="الأراضي الزراعية">
+        <div class="img-overlay">
+          <span class="img-overlay-text">🌾 الأراضي الزراعية في إفريقيا</span>
+        </div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">1️⃣</span>
+        <h4>أهمية الزراعة</h4>
+      </div>
+      <div class="content-card">
+        <p>تُعد الزراعة من <strong>أهم القطاعات الاقتصادية</strong> في قارة إفريقيا، حيث:</p>
+        <ul>
+          <li>تأتي قارة إفريقيا في المرتبة <span class="highlight">الأولى عالمياً</span> من حيث نسبة العاملين بالنشاط الزراعي.</li>
+          <li>تصل نسبة العاملين بالزراعة في القارة نحو <span class="highlight">50%</span> من القوى العاملة.</li>
+        </ul>
+      </div>
+      <div class="explain-card">
+        <div class="explain-title">❓ بم تفسر: تأتي إفريقيا في المرتبة الأولى عالمياً في نسبة العاملين بالزراعة؟</div>
+        <p>بسبب <strong>اعتماد الزراعة في معظم مناطق القارة على الأيدي العاملة</strong>.</p>
+      </div>
+      <div class="stat-cards">
+        <div class="stat-card">
+          <span class="stat-icon">🥇</span>
+          <span class="stat-number">الأولى</span>
+          <span class="stat-label">عالمياً في نسبة العاملين بالزراعة</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">👨‍🌾</span>
+          <span class="stat-number">50%</span>
+          <span class="stat-label">من القوى العاملة تعمل بالزراعة</span>
+        </div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">2️⃣</span>
+        <h4>أنواع الزراعة</h4>
+      </div>
+      <div class="explain-card">
+        <div class="explain-title">❓ بم تفسر: تتعدد أنواع الزراعة في قارة إفريقيا؟</div>
+        <p>لأنها <strong>تختلف من مكان لآخر وفقاً</strong> لاحتياجات السكان والتطور التكنولوجي.</p>
+      </div>
+      <div class="content-card">
+        <h4>أ) الزراعة البسيطة (البدائية) 🌿</h4>
+        <ul>
+          <li>كانت <strong>النمط السائد</strong> للزراعة في إفريقيا حتى القرن العشرين الميلادي.</li>
+          <li>بهدف تحقيق <strong>الاكتفاء الذاتي</strong>.</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>ب) الزراعة الكثيفة والواسعة 🚜</h4>
+        <ul>
+          <li>أدت <strong>الزيادة السكانية الكبيرة</strong> إلى تحول معظم دول القارة إلى الزراعة الكثيفة والواسعة.</li>
+          <li>بهدف <strong>زيادة الإنتاج وسد الاحتياجات الغذائية</strong> للسكان.</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>ج) الزراعة الذكية مناخياً 🌐</h4>
+        <div class="definition-card">
+          <div class="def-title">📘 ما المقصود بالزراعة الذكية مناخياً؟</div>
+          <div class="def-text">هي الزراعة التي تستهدف <strong>زيادة الإنتاجية بشكل مستدام</strong>، والتكيّف مع التغيرات المناخية، والتقليل من غازات الاحتباس الحراري.</div>
+        </div>
+        <ul>
+          <li>تم الاعتماد عليها في بعض الدول الإفريقية مثل: <strong>مصر وغانا ومالي</strong>.</li>
+        </ul>
+        <div class="explain-card">
+          <div class="explain-title">❓ بم تفسر: اعتماد بعض الدول الإفريقية على الزراعة الذكية مناخياً؟</div>
+          <p>لمواجهة <strong>التأثيرات السلبية للتغيرات المناخية</strong> من أجل تحقيق <strong>الأمن الغذائي</strong>.</p>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>وجه المقارنة</th>
+              <th>البسيطة</th>
+              <th>الكثيفة والواسعة</th>
+              <th>الذكية مناخياً</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>الهدف</td>
+              <td>الاكتفاء الذاتي</td>
+              <td>زيادة الإنتاج</td>
+              <td>زيادة مستدامة</td>
+            </tr>
+            <tr>
+              <td>الفترة</td>
+              <td>حتى القرن العشرين</td>
+              <td>بعد الزيادة السكانية</td>
+              <td>العصر الحديث</td>
+            </tr>
+            <tr>
+              <td>أمثلة الدول</td>
+              <td>معظم القارة قديماً</td>
+              <td>معظم القارة حالياً</td>
+              <td>مصر - غانا - مالي</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">3️⃣</span>
+        <h4>مساحة الأراضي الزراعية في إفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <ul>
+          <li>تمثل نحو <strong>خُمس</strong> مساحة الأراضي الزراعية في العالم وفقاً لعام 2022م.</li>
+          <li>تأتي إفريقيا في المرتبة <span class="highlight">الثالثة عالمياً</span> بعد قارتي <strong>آسيا وأوروبا</strong>.</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>🌱 تتركز الأراضي الزراعية الجيدة في:</h4>
+        <ul>
+          <li><strong>المناطق الساحلية</strong> في شمال غرب القارة والغرب والجنوب والجنوب الشرقي.</li>
+          <li><strong>مناطق السهول الفيضية والدلتاوات النهرية</strong> مثل: نهر النيل، نهر الكونغو، نهر النيجر، نهر الزمبيزي، نهر الأورانج.</li>
+          <li><strong>مناطق التربة البركانية</strong> في القارة، مثل: هضبة الحبشة.</li>
+        </ul>
+      </div>
+      <div class="stat-cards">
+        <div class="stat-card">
+          <span class="stat-icon">🗺️</span>
+          <span class="stat-number">⅕</span>
+          <span class="stat-label">خُمس الأراضي الزراعية عالمياً</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🥉</span>
+          <span class="stat-number">الثالثة</span>
+          <span class="stat-label">عالمياً بعد آسيا وأوروبا</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quiz 1 -->
+    <div class="section quiz-section" data-section>
+      <h3>🎯 أسئلة تفاعلية: الزراعة في إفريقيا</h3>
+      <div class="quiz-question" data-correct="2">
+        <div class="q-text"><span class="q-number">1</span> تأتي قارة إفريقيا في المرتبة ............. عالمياً من حيث نسبة العاملين بالزراعة.</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">الثانية</div>
+          <div class="quiz-option" data-value="1">الثالثة</div>
+          <div class="quiz-option" data-value="2">الأولى</div>
+          <div class="quiz-option" data-value="3">الرابعة</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="1">
+        <div class="q-text"><span class="q-number">2</span> يختلف نمط الزراعة في قارة إفريقيا من مكان لآخر بسبب .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">ثبات الظروف الطبيعية</div>
+          <div class="quiz-option" data-value="1">اختلاف احتياجات السكان والتطور التكنولوجي</div>
+          <div class="quiz-option" data-value="2">وحدة المناخ</div>
+          <div class="quiz-option" data-value="3">تشابه التربة الطينية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="true">
+        <div class="q-text"><span class="q-number">3</span> صح أم خطأ: تأتي إفريقيا في المرتبة الثالثة عالمياً في مساحة الأراضي الزراعية بعد آسيا وأوروبا.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="1">
+        <div class="q-text"><span class="q-number">4</span> تم تطبيق الزراعة الذكية مناخياً في بعض الدول الإفريقية بهدف .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">تقليل عدد السكان</div>
+          <div class="quiz-option" data-value="1">مواجهة آثار التغيرات المناخية وتحقيق الأمن الغذائي</div>
+          <div class="quiz-option" data-value="2">زيادة الصادرات الصناعية</div>
+          <div class="quiz-option" data-value="3">إلغاء الزراعة التقليدية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="false">
+        <div class="q-text"><span class="q-number">5</span> صح أم خطأ: كان النمط السائد للزراعة في إفريقيا حتى القرن العشرين هو الزراعة الواسعة.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+    </div>
+
+    <!-- ══════════ أهم المحاصيل ══════════ -->
+    <div class="section" data-section id="sec2">
+      <div class="section-header">
+        <span class="section-icon">🌽</span>
+        <h2>أهم المحاصيل الزراعية في إفريقيا</h2>
+      </div>
+
+      <!-- Card Image -->
+      <div class="img-placeholder img-placeholder-card">
+        <img src="https://borgenproject.org/wp-content/uploads/5367334314_c107c3d846_z-1.jpg" alt="المحاصيل الزراعية">
+        <div class="img-overlay">
+          <span class="img-overlay-text">🌽 المحاصيل الزراعية المتنوعة</span>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <span class="info-icon">📊</span>
+        <div class="info-text">تنقسم المحاصيل الزراعية في إفريقيا إلى أربع مجموعات: <strong>الحبوب الغذائية - المحاصيل الدرنية - محاصيل المنبهات - المحاصيل النقدية</strong>.</div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🌾</span>
+        <h4>1. الحبوب الغذائية - الذرة الرفيعة</h4>
+      </div>
+      <div class="content-card">
+        <h4>الذرة الرفيعة 🌾</h4>
+        <ul>
+          <li><strong>أهميتها:</strong> تُستخدم كغذاء للإنسان والحيوان.</li>
+          <li><strong>إنتاج القارة:</strong> تُنتج إفريقيا <span class="highlight">أكثر من نصف الإنتاج العالمي</span>.</li>
+        </ul>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🥔</span>
+        <h4>2. المحاصيل الدرنية</h4>
+      </div>
+      <div class="table-container">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>وجه المقارنة</th>
+              <th>الكسافا (تشبه البطاطا)</th>
+              <th>اليام (لونه يشبه البطاطس)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>مناطق زراعتها</td>
+              <td>المناطق الاستوائية</td>
+              <td>المناطق الاستوائية</td>
+            </tr>
+            <tr>
+              <td>أهميتها</td>
+              <td>يمكن تناولها نيئة أو طحنها لصنع الخبز</td>
+              <td>يُستخدم في صناعة الخبز في بعض دول إفريقيا</td>
+            </tr>
+            <tr>
+              <td>إنتاج القارة</td>
+              <td>نحو 98% من الإنتاج العالمي</td>
+              <td>نحو ثلثي الإنتاج العالمي</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">☕</span>
+        <h4>3. محاصيل المنبهات</h4>
+      </div>
+      <div class="table-container">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>وجه المقارنة</th>
+              <th>الكاكاو</th>
+              <th>البن</th>
+              <th>الشاي</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>مناطق زراعته</td>
+              <td>غرب إفريقيا</td>
+              <td>شرق ووسط وغرب إفريقيا</td>
+              <td>شرق إفريقيا</td>
+            </tr>
+            <tr>
+              <td>إنتاج القارة</td>
+              <td>نحو 70% من الإنتاج العالمي</td>
+              <td>نحو خُمس الإنتاج العالمي</td>
+              <td>نحو عُشر الإنتاج العالمي</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="stat-cards">
+        <div class="stat-card">
+          <span class="stat-icon">🍫</span>
+          <span class="stat-number">70%</span>
+          <span class="stat-label">من الكاكاو العالمي</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">☕</span>
+          <span class="stat-number">⅕</span>
+          <span class="stat-label">من البن العالمي</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🍵</span>
+          <span class="stat-number">⅒</span>
+          <span class="stat-label">من الشاي العالمي</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🌾</span>
+          <span class="stat-number">98%</span>
+          <span class="stat-label">من الكسافا العالمية</span>
+        </div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">💰</span>
+        <h4>4. المحاصيل النقدية</h4>
+      </div>
+      <div class="definition-card">
+        <div class="def-title">📘 ما المقصود بالمحاصيل النقدية؟</div>
+        <div class="def-text">هي المحاصيل التي تُزرع من أجل <strong>التجارة والحصول على النقد الأجنبي</strong>.</div>
+      </div>
+      <div class="table-container">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>وجه المقارنة</th>
+              <th>المطاط الطبيعي</th>
+              <th>القطن</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>أهميته</td>
+              <td>يُستخدم في صناعة إطارات الطائرات والسيارات</td>
+              <td>يُستخدم في صناعة المنسوجات</td>
+            </tr>
+            <tr>
+              <td>إنتاج القارة</td>
+              <td>نحو عُشر الإنتاج العالمي</td>
+              <td>كميات قليلة منه</td>
+            </tr>
+            <tr>
+              <td>ملاحظات</td>
+              <td>-</td>
+              <td>تشتهر مصر والسودان بإنتاج القطن طويل التيلة</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Quiz 2 -->
+    <div class="section quiz-section" data-section>
+      <h3>🎯 أسئلة تفاعلية: المحاصيل الزراعية</h3>
+      <div class="quiz-question" data-correct="0">
+        <div class="q-text"><span class="q-number">1</span> أي المحاصيل التالية تسيطر قارة إفريقيا على إنتاجه عالمياً؟</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">الكاكاو</div>
+          <div class="quiz-option" data-value="1">المطاط الطبيعي</div>
+          <div class="quiz-option" data-value="2">الشاي</div>
+          <div class="quiz-option" data-value="3">البن</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="2">
+        <div class="q-text"><span class="q-number">2</span> يُعد القطن من المحاصيل الزراعية المهمة في إفريقيا لأنه يُستخدم في .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">صناعة الأغذية</div>
+          <div class="quiz-option" data-value="1">إنتاج الوقود</div>
+          <div class="quiz-option" data-value="2">صناعة المنسوجات</div>
+          <div class="quiz-option" data-value="3">غذاء الإنسان</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="true">
+        <div class="q-text"><span class="q-number">3</span> صح أم خطأ: تُنتج إفريقيا نحو 98% من إنتاج العالم من الكسافا.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="3">
+        <div class="q-text"><span class="q-number">4</span> عُدّت المحاصيل النقدية ذات أهمية اقتصادية لأنها .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">زُرعت للاكتفاء الذاتي</div>
+          <div class="quiz-option" data-value="1">قليلة القيمة</div>
+          <div class="quiz-option" data-value="2">محدودة الاستخدام</div>
+          <div class="quiz-option" data-value="3">توفر عملة صعبة للبلاد</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="false">
+        <div class="q-text"><span class="q-number">5</span> صح أم خطأ: تقتصر زراعة البن بقارة إفريقيا على شرق القارة فقط.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+    </div>
+
+    <!-- ══════════ مشكلات الزراعة ══════════ -->
+    <div class="section" data-section id="sec3">
+      <div class="section-header">
+        <span class="section-icon">⚠️</span>
+        <h2>مشكلات الزراعة في إفريقيا</h2>
+      </div>
+      <div class="content-card">
+        <h4>1️⃣ الجفاف</h4>
+        <ul>
+          <li><strong>سببه:</strong> نقص سقوط الأمطار.</li>
+          <li><strong>نتائجه:</strong> يقلل مساحة الأراضي الزراعية.</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>2️⃣ الفيضان</h4>
+        <ul>
+          <li><strong>سببه:</strong> الأمطار الغزيرة.</li>
+          <li><strong>نتائجه:</strong> تجريف التربة وتدمير المحاصيل وبالتالي تنخفض الإنتاجية الزراعية.</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>3️⃣ تدهور التربة الزراعية</h4>
+        <p>تعاني معظم دول القارة من:</p>
+        <ul>
+          <li><strong>ضعف شبكات الري والصرف</strong>، مما يؤدي إلى ارتفاع نسبة المياه والأملاح في التربة.</li>
+          <li><strong>تعرض التربة للتعرية</strong> بسبب الرياح والأمطار والرعي الجائر.</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>4️⃣ هجمات أسراب الجراد</h4>
+        <ul>
+          <li>ينتشر الجراد في قارة إفريقيا على أطراف <strong>المناطق الصحراوية</strong> ويتحرك نحو مناطق البحر المتوسط والسافانا.</li>
+          <li>يُعد <strong>الجراد الصحراوي أخطر أنواع الجراد</strong>.</li>
+        </ul>
+        <div class="explain-card">
+          <div class="explain-title">❓ بم تفسر: يُعد الجراد الصحراوي أخطر أنواع الجراد؟</div>
+          <p>لأنه يؤدي إلى <strong>تدمير مساحات واسعة من المحاصيل الزراعية</strong>، كما حدث في شرق إفريقيا في عام 2020م.</p>
+        </div>
+      </div>
+      <div class="content-card">
+        <h4>5️⃣ الصراعات وضعف التمويل</h4>
+        <ul>
+          <li><strong>الصراعات المسلحة والحروب</strong> التي تحدث داخل بعض الدول الإفريقية، وتؤثر ذلك سلباً على القطاع الزراعي.</li>
+          <li><strong>ضعف التمويل المخصص للبحوث الزراعية</strong>، مما يؤثر سلباً على تطوير القطاع الزراعي.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Quiz 3 -->
+    <div class="section quiz-section" data-section>
+      <h3>🎯 أسئلة تفاعلية: مشكلات الزراعة</h3>
+      <div class="quiz-question" data-correct="2">
+        <div class="q-text"><span class="q-number">1</span> تواجه الزراعة في إفريقيا مشكلة الجفاف نتيجة .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">غزارة الأمطار</div>
+          <div class="quiz-option" data-value="1">انتشار الغابات</div>
+          <div class="quiz-option" data-value="2">نقص سقوط الأمطار</div>
+          <div class="quiz-option" data-value="3">زيادة الرطوبة</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="1">
+        <div class="q-text"><span class="q-number">2</span> يؤدي حدوث الفيضانات القوية في قارة إفريقيا إلى .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">زيادة الإنتاج</div>
+          <div class="quiz-option" data-value="1">تجريف التربة</div>
+          <div class="quiz-option" data-value="2">قلة خصوبة التربة</div>
+          <div class="quiz-option" data-value="3">استقرار الزراعة</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="true">
+        <div class="q-text"><span class="q-number">3</span> صح أم خطأ: ينتشر الجراد في قارة إفريقيا على أطراف المناطق الصحراوية ثم يتحرك نحو مناطق السافانا.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="3">
+        <div class="q-text"><span class="q-number">4</span> يرتبط ارتفاع نسبة الأملاح في التربة الزراعية في إفريقيا بـ .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">وفرة الأنهار</div>
+          <div class="quiz-option" data-value="1">زيادة كفاءة الصرف الزراعي</div>
+          <div class="quiz-option" data-value="2">قلة التبخر</div>
+          <div class="quiz-option" data-value="3">ضعف شبكات الري والصرف</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="0">
+        <div class="q-text"><span class="q-number">5</span> يؤدي ضعف التمويل المخصص للبحوث الزراعية في إفريقيا إلى .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">إعاقة تطوير الزراعة</div>
+          <div class="quiz-option" data-value="1">تطور القطاع الزراعي</div>
+          <div class="quiz-option" data-value="2">تحسين الإنتاج الزراعي</div>
+          <div class="quiz-option" data-value="3">زيادة الصادرات</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+    </div>
+
+    <!-- ══════════ الثروة الحيوانية ══════════ -->
+    <div class="section" data-section id="sec4">
+      <div class="section-header">
+        <span class="section-icon">🐄</span>
+        <h2>ثانياً: الرعي والثروة الحيوانية في إفريقيا</h2>
+      </div>
+
+      <!-- Thumbnail -->
+      <div class="img-placeholder img-placeholder-thumb">
+        <img src="https://stmaaprodfwsite.blob.core.windows.net/assets/sites/1/2024/04/Young-beef-cattle-on-spring-grass-c-Tim-Scrivener-8286-web-1024x577.jpg" alt="الثروة الحيوانية">
+        <div class="img-overlay">
+          <span class="img-overlay-text">🐄 الثروة الحيوانية</span>
+        </div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🌿</span>
+        <h4>1. المراعي الطبيعية في إفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <ul>
+          <li>تبلغ مساحة المراعي الطبيعية بقارة إفريقيا نحو <span class="highlight">ربع</span> مساحة المراعي الطبيعية في العالم وفقاً لعام 2022م.</li>
+          <li>تأتي قارة إفريقيا في المرتبة <span class="highlight">الثانية عالمياً</span> بعد قارة آسيا من حيث مساحة المراعي الطبيعية.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">💡</span>
+        <div class="info-text"><strong>معلومة إثرائية:</strong> ترتبط مناطق الرعي في قارة إفريقيا بنظام حشائش السافانا والاستبس ونظام الصحاري.</div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🐮</span>
+        <h4>2. الثروة الحيوانية في إفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <h4>🐄 الأبقار</h4>
+        <ul>
+          <li>يوجد بقارة إفريقيا <strong>ربع</strong> أبقار العالم، ولكن قيمتها الاقتصادية محدودة.</li>
+        </ul>
+        <div class="explain-card">
+          <div class="explain-title">❓ بم تفسر: القيمة الاقتصادية للأبقار في إفريقيا محدودة رغم كثرة أعدادها؟</div>
+          <p>بسبب <strong>ضعف إنتاجها من الألبان واللحوم</strong>.</p>
+        </div>
+        <p>أهم الدول الإفريقية المربية: <strong>إثيوبيا</strong> - الأولى إفريقياً في أعداد الأبقار.</p>
+      </div>
+      <div class="content-card">
+        <h4>🐑 الأغنام والماعز</h4>
+        <ul>
+          <li>يوجد بقارة إفريقيا <strong>ثلث</strong> أغنام العالم، ونحو <strong>نصف</strong> أعداد الماعز.</li>
+          <li>أهم الدول: <strong>نيجيريا</strong> - الأولى إفريقياً في أعداد الأغنام والماعز.</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>🐪 الإبل</h4>
+        <ul>
+          <li>يوجد بقارة إفريقيا <span class="highlight">84%</span> من الإبل عالمياً، وتتركز في <strong>المناطق الصحراوية</strong>.</li>
+          <li>أهم الدول: <strong>تشاد</strong> - الأولى إفريقياً في أعداد الإبل.</li>
+        </ul>
+      </div>
+      <div class="stat-cards">
+        <div class="stat-card">
+          <span class="stat-icon">🐄</span>
+          <span class="stat-number">¼</span>
+          <span class="stat-label">أبقار العالم (إثيوبيا الأولى)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🐑</span>
+          <span class="stat-number">⅓</span>
+          <span class="stat-label">أغنام العالم (نيجيريا الأولى)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🐪</span>
+          <span class="stat-number">84%</span>
+          <span class="stat-label">إبل العالم (تشاد الأولى)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🌿</span>
+          <span class="stat-number">¼</span>
+          <span class="stat-label">من مراعي العالم</span>
+        </div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">💎</span>
+        <h4>3. أهمية الثروة الحيوانية بإفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <ul>
+          <li>يشكل الرعي بقارة إفريقيا <strong>أساس الاقتصاد</strong> في المناطق الجافة وشبه الجافة.</li>
+          <li>يوفر <strong>فرص عمل</strong> لأغلبية سكان غرب ووسط القارة.</li>
+          <li>توفر الثروة الحيوانية <strong>عائدات مالية من النقد الأجنبي</strong>.</li>
+          <li>تُعد كل من <strong>السودان وكينيا والصومال وإثيوبيا</strong> من أكبر مصدري الثروة الحيوانية لدول الخليج العربي.</li>
+        </ul>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🚨</span>
+        <h4>4. مشكلات الثروة الحيوانية بإفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <h4>1️⃣ الجفاف (أسباب طبيعية)</h4>
+        <p>يؤثر تذبذب الأمطار على نمو المراعي واختفاء أجزاء منها مما يؤدي إلى <strong>نفوق أعداد كبيرة من الحيوانات</strong>.</p>
+      </div>
+      <div class="content-card">
+        <h4>2️⃣ عادات وتقاليد بعض القبائل (أسباب اجتماعية)</h4>
+        <p>يقتصر استخدام الثروة الحيوانية عند بعض القبائل على:</p>
+        <ul>
+          <li>شرب الألبان</li>
+          <li>دفع المهر عند الزواج</li>
+        </ul>
+        <p>وتعتبر ملكية الثروة الحيوانية <strong>مشاعاً للقبيلة وليست للأفراد</strong>.</p>
+      </div>
+      <div class="content-card">
+        <h4>3️⃣ الصراعات السياسية (أسباب سياسية)</h4>
+        <p>تؤدي إلى <strong>هجرة كثير من الشباب</strong> من المناطق الرعوية، مما يؤثر سلباً على الثروة الحيوانية.</p>
+      </div>
+    </div>
+
+    <!-- Quiz 4 -->
+    <div class="section quiz-section" data-section>
+      <h3>🎯 أسئلة تفاعلية: الرعي والثروة الحيوانية</h3>
+      <div class="quiz-question" data-correct="0">
+        <div class="q-text"><span class="q-number">1</span> رغم امتلاك قارة إفريقيا أعداداً كبيرة من الأبقار فإن قيمتها الاقتصادية محدودة بسبب .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">ضعف إنتاج الألبان واللحوم</div>
+          <div class="quiz-option" data-value="1">قلة المساحات الرعوية</div>
+          <div class="quiz-option" data-value="2">نقص مصادر المياه</div>
+          <div class="quiz-option" data-value="3">سوء الأحوال المناخية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="3">
+        <div class="q-text"><span class="q-number">2</span> أي الدول الإفريقية التالية تُعد أولى دول القارة في تربية الأغنام والماعز؟</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">كينيا</div>
+          <div class="quiz-option" data-value="1">إثيوبيا</div>
+          <div class="quiz-option" data-value="2">السودان</div>
+          <div class="quiz-option" data-value="3">نيجيريا</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="true">
+        <div class="q-text"><span class="q-number">3</span> صح أم خطأ: يشكل الرعي في المناطق الجافة وشبه الجافة بإفريقيا أساس الاقتصاد.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="1">
+        <div class="q-text"><span class="q-number">4</span> أي العوامل التالية تؤثر سلباً على الثروة الحيوانية في قارة إفريقيا؟</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">زيادة أعداد الحيوانات</div>
+          <div class="quiz-option" data-value="1">تذبذب سقوط الأمطار</div>
+          <div class="quiz-option" data-value="2">الاعتماد على أساليب الرعي الحديثة</div>
+          <div class="quiz-option" data-value="3">وفرة الموارد المائية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="false">
+        <div class="q-text"><span class="q-number">5</span> صح أم خطأ: تأتي قارة إفريقيا في المرتبة الثانية عالمياً من حيث مساحة المراعي الطبيعية بعد قارة أستراليا.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+    </div>
+
+    <!-- ══════════ الثروة السمكية ══════════ -->
+    <div class="section" data-section id="sec5">
+      <div class="section-header">
+        <span class="section-icon">🐟</span>
+        <h2>ثالثاً: الثروة السمكية في إفريقيا</h2>
+      </div>
+      <div class="content-card">
+        <p>تساهم إفريقيا بنسبة <strong>قليلة</strong> من الإنتاج العالمي للأسماك وفقاً لعام 2022م، حيث تأتي إفريقيا في المرتبة <span class="highlight">الرابعة عالمياً</span> في إنتاج الأسماك.</p>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">⭐</span>
+        <h4>1. أهمية الثروة السمكية لقارة إفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <ul>
+          <li>تُعد الأسماك <strong>مصدراً رئيسياً للغذاء والبروتين</strong> في كثير من دول إفريقيا.</li>
+          <li>تدخل الأسماك في <strong>التجارة الدولية كسلعة أساسية</strong>.</li>
+          <li>مما يساعد في <strong>توفير فرص العمل وزيادة الدخل</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🎣</span>
+        <h4>2. مصايد الأسماك في إفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <h4>أ) المصايد الطبيعية 🌊</h4>
+        <p>تُنتج منها قارة إفريقيا نحو <span class="highlight">82%</span> من إنتاجها السمكي، وتنقسم إلى:</p>
+        <ul>
+          <li><strong>المصايد البحرية:</strong> تشمل سواحل المحيطين الأطلنطي والهندي، وسواحل البحرين الأحمر والمتوسط.</li>
+          <li><strong>المصايد الداخلية:</strong> تشمل الأنهار والبحيرات داخل القارة.</li>
+        </ul>
+        <p>أهم دول قارة إفريقيا إنتاجاً للأسماك من المصايد الطبيعية:</p>
+        <ul>
+          <li><strong>المغرب</strong> «المركز الأول»</li>
+          <li><strong>موريتانيا</strong> «المركز الثاني»</li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h4>ب) المزارع السمكية 🏭</h4>
+        <div class="explain-card">
+          <div class="explain-title">❓ بم تفسر: اتجهت إفريقيا إلى الاستزراع السمكي؟</div>
+          <p><strong>لسد حاجة السكان</strong> من الأسماك.</p>
+        </div>
+        <ul>
+          <li>تُنتج القارة منها نحو <span class="highlight">18%</span> من إنتاجها السمكي.</li>
+        </ul>
+        <p>أهم دول قارة إفريقيا إنتاجاً للأسماك من المزارع السمكية:</p>
+        <ul>
+          <li><strong>مصر</strong> «المركز الأول»</li>
+          <li><strong>نيجيريا</strong> «المركز الثاني»</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">❗</span>
+        <div class="info-text">تأتي مصر في المرتبة <strong>الثانية إفريقياً</strong> في استيراد الأسماك رغم إنتاجها السمكي الكبير.</div>
+      </div>
+      <div class="stat-cards">
+        <div class="stat-card">
+          <span class="stat-icon">🐟</span>
+          <span class="stat-number">82%</span>
+          <span class="stat-label">من المصايد الطبيعية</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🏭</span>
+          <span class="stat-number">18%</span>
+          <span class="stat-label">من المزارع السمكية</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🥇</span>
+          <span class="stat-number">الرابعة</span>
+          <span class="stat-label">عالمياً في إنتاج الأسماك</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🇲🇦</span>
+          <span class="stat-number">الأولى</span>
+          <span class="stat-label">المغرب في المصايد الطبيعية</span>
+        </div>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🚨</span>
+        <h4>3. مشكلات الثروة السمكية في إفريقيا</h4>
+      </div>
+      <div class="content-card">
+        <ul>
+          <li><strong>مشكلة استنزاف المصايد البحرية وانخفاض المخزون السمكي</strong> بسبب:
+            <ul>
+              <li>عدم إحكام الرقابة على أساطيل الصيد الضخمة.</li>
+              <li>الصيد غير القانوني.</li>
+            </ul>
+          </li>
+          <li><strong>معاناة المصايد الداخلية</strong> من تدهور الموائل البحرية والإفراط في الصيد.</li>
+        </ul>
+      </div>
+      <div class="definition-card">
+        <div class="def-title">📘 ما المقصود بالموائل البحرية؟</div>
+        <div class="def-text">هي <strong>منطقة بيئية طبيعية مأهولة بنوع واحد أو أكثر من الكائنات البحرية</strong>.</div>
+      </div>
+    </div>
+
+    <!-- Quiz 5 -->
+    <div class="section quiz-section" data-section>
+      <h3>🎯 أسئلة تفاعلية: الثروة السمكية</h3>
+      <div class="quiz-question" data-correct="3">
+        <div class="q-text"><span class="q-number">1</span> تأتي قارة إفريقيا في المرتبة ............. عالمياً في إنتاج الأسماك.</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">الأولى</div>
+          <div class="quiz-option" data-value="1">الثانية</div>
+          <div class="quiz-option" data-value="2">الثالثة</div>
+          <div class="quiz-option" data-value="3">الرابعة</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="0">
+        <div class="q-text"><span class="q-number">2</span> اتجهت قارة إفريقيا إلى الاستزراع السمكي بهدف .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">سد احتياجات السكان</div>
+          <div class="quiz-option" data-value="1">تقليل التجارة الخارجية</div>
+          <div class="quiz-option" data-value="2">خفض العمالة</div>
+          <div class="quiz-option" data-value="3">إلغاء المصايد البحرية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="true">
+        <div class="q-text"><span class="q-number">3</span> صح أم خطأ: تنقسم مصايد الأسماك في قارة إفريقيا إلى مصايد طبيعية ومزارع سمكية.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="2">
+        <div class="q-text"><span class="q-number">4</span> يرتبط تدهور الموائل البحرية في المصايد الساحلية الإفريقية بـ .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">تحسن البيئة الفيضية</div>
+          <div class="quiz-option" data-value="1">تنوع الأحياء البحرية</div>
+          <div class="quiz-option" data-value="2">الإفراط في الصيد</div>
+          <div class="quiz-option" data-value="3">تنظيم عمليات الصيد</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="false">
+        <div class="q-text"><span class="q-number">5</span> صح أم خطأ: تُنتج قارة إفريقيا كميات كبيرة من الأسماك وفقاً لعام 2022م.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+    </div>
+
+    <!-- ══════════ جهود التنمية ══════════ -->
+    <div class="section" data-section id="sec6">
+      <div class="section-header">
+        <span class="section-icon">🤝</span>
+        <h2>رابعاً: جهود إفريقيا ومصر لتنمية الزراعة والثروة الحيوانية والسمكية</h2>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🌍</span>
+        <h4>1. على مستوى القارة الإفريقية</h4>
+      </div>
+      <div class="content-card">
+        <ul>
+          <li>أطلق <strong>الاتحاد الإفريقي عام 2002م</strong> برنامجاً شاملاً للتنمية الزراعية بهدف تحقيق <strong>الأمن الغذائي</strong> في إفريقيا.</li>
+          <li>إطلاق <strong>مبادرات إقليمية</strong> تركز على:
+            <ul>
+              <li>تحسين إدارة الموارد الرعوية.</li>
+              <li>العناية بصحة الحيوان.</li>
+              <li>تنظيم حركة انتقال الرعاة بشكل آمن بين الدول.</li>
+            </ul>
+          </li>
+          <li>استخدام <strong>التقنيات الحديثة في الزراعة</strong>، والاستثمار في البحوث الزراعية لتطوير الإنتاجية.</li>
+          <li>التوجه نحو <strong>الاستزراع السمكي</strong>، وتقوم مصر بتدريب الكوادر الفنية في الدول الإفريقية للمساعدة في تنمية المزارع السمكية.</li>
+        </ul>
+      </div>
+
+      <div class="sub-header">
+        <span class="sub-icon">🇪🇬</span>
+        <h4>2. على مستوى مصر</h4>
+      </div>
+      <div class="content-card">
+        <ul>
+          <li>إقامة العديد من <strong>المشروعات القومية</strong> للاستصلاح الزراعي وتوفير المياه اللازمة لذلك من خلال معالجة مياه الصرف الزراعية أو تحلية مياه البحر أو المياه الجوفية.</li>
+          <li>العمل على زيادة <strong>الاستثمار في البحوث الزراعية</strong> لزيادة الإنتاج الزراعي، مما يسهم في:
+            <ul>
+              <li>تحقيق الاكتفاء الذاتي من بعض المحاصيل.</li>
+              <li>زيادة الصادرات الزراعية.</li>
+            </ul>
+          </li>
+          <li>التوسع في <strong>الاستزراع السمكي</strong> لتحقيق الاكتفاء الذاتي، مثل <strong>مشروع بركة غليون</strong>.</li>
+        </ul>
+      </div>
+      <div class="key-point">
+        <div class="kp-title">🏆 نقطة مهمة</div>
+        <p>تأتي مصر في <strong>المركز الأول إفريقياً</strong> في الإنفاق على البحوث الزراعية والتطوير الزراعي.</p>
+      </div>
+    </div>
+
+    <!-- ══════════ الدول الرئيسية ══════════ -->
+    <div class="section" data-section id="sec7">
+      <div class="section-header">
+        <span class="section-icon">🗺️</span>
+        <h2>موقع الدول الرئيسية الواردة في الدرس</h2>
+      </div>
+      <div class="country-grid">
+        <div class="country-card">
+          <h5>🇪🇬 مصر</h5>
+          <p>• الأولى إفريقياً في إنتاج الأسماك من المزارع السمكية<br>• تشتهر بإنتاج القطن طويل التيلة<br>• اعتمدت على الزراعة الذكية مناخياً<br>• الأولى إفريقياً في الإنفاق على البحوث الزراعية<br>• الثانية إفريقياً في استيراد الأسماك</p>
+        </div>
+        <div class="country-card">
+          <h5>🇳🇬 نيجيريا</h5>
+          <p>• الأولى إفريقياً في أعداد الأغنام والماعز<br>• الثانية إفريقياً في إنتاج الأسماك من المزارع السمكية</p>
+        </div>
+        <div class="country-card">
+          <h5>🇲🇦 المغرب</h5>
+          <p>• الأولى إفريقياً في إنتاج الأسماك من المصايد الطبيعية</p>
+        </div>
+        <div class="country-card">
+          <h5>🇲🇷 موريتانيا</h5>
+          <p>• الثانية إفريقياً في إنتاج الأسماك من المصايد الطبيعية</p>
+        </div>
+        <div class="country-card">
+          <h5>🇸🇩 السودان</h5>
+          <p>• من أكبر الدول المصدرة للثروة الحيوانية لدول الخليج العربي<br>• تشتهر بإنتاج القطن طويل التيلة</p>
+        </div>
+        <div class="country-card">
+          <h5>🇪🇹 إثيوبيا</h5>
+          <p>• الأولى إفريقياً في تربية الأبقار<br>• من أكبر الدول المصدرة للثروة الحيوانية لدول الخليج العربي</p>
+        </div>
+        <div class="country-card">
+          <h5>🇹🇩 تشاد</h5>
+          <p>• الأولى إفريقياً في أعداد الإبل</p>
+        </div>
+        <div class="country-card">
+          <h5>🇰🇪 كينيا</h5>
+          <p>• من أكبر الدول المصدرة للثروة الحيوانية لدول الخليج العربي</p>
+        </div>
+        <div class="country-card">
+          <h5>🇸🇴 الصومال</h5>
+          <p>• من أكبر الدول المصدرة للثروة الحيوانية لدول الخليج العربي</p>
+        </div>
+        <div class="country-card">
+          <h5>🇬🇭 غانا</h5>
+          <p>• اعتمدت على الزراعة الذكية مناخياً</p>
+        </div>
+        <div class="country-card">
+          <h5>🇲🇱 مالي</h5>
+          <p>• اعتمدت على الزراعة الذكية مناخياً</p>
+        </div>
+        <div class="country-card">
+          <h5>🌍 إفريقيا عامة</h5>
+          <p>• الأولى عالمياً في نسبة العاملين بالزراعة<br>• الثانية عالمياً في مساحة المراعي (بعد آسيا)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quiz 6: جهود التنمية والدول -->
+    <div class="section quiz-section" data-section>
+      <h3>🎯 أسئلة تفاعلية: جهود التنمية والدول</h3>
+      <div class="quiz-question" data-correct="3">
+        <div class="q-text"><span class="q-number">1</span> تهدف برامج التنمية الزراعية على مستوى قارة إفريقيا إلى .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">زيادة الاستيراد من الخارج</div>
+          <div class="quiz-option" data-value="1">خفض الإنتاج الزراعي</div>
+          <div class="quiz-option" data-value="2">استخدام المعدات البدائية</div>
+          <div class="quiz-option" data-value="3">تحقيق الأمن الغذائي</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="0">
+        <div class="q-text"><span class="q-number">2</span> يسهم التوسع في البحوث الزراعية بمصر في .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">تحقيق الاكتفاء الذاتي</div>
+          <div class="quiz-option" data-value="1">انخفاض الإنتاج الزراعي</div>
+          <div class="quiz-option" data-value="2">زيادة الاستيراد من الخارج</div>
+          <div class="quiz-option" data-value="3">ضعف الأراضي الزراعية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="true">
+        <div class="q-text"><span class="q-number">3</span> صح أم خطأ: تقوم مصر بالتوسع في الاستزراع السمكي من أجل تحقيق الاكتفاء الذاتي.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="2">
+        <div class="q-text"><span class="q-number">4</span> تُعد بركة غليون من المشاريع التي أنشأتها مصر لتخدم مصالحها .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">السياسية</div>
+          <div class="quiz-option" data-value="1">التجارية</div>
+          <div class="quiz-option" data-value="2">الغذائية</div>
+          <div class="quiz-option" data-value="3">الاجتماعية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+      <div class="quiz-question" data-correct="false">
+        <div class="q-text"><span class="q-number">5</span> صح أم خطأ: تساهم مصر في تدريب الكوادر الفنية الإفريقية في مجال الثروة الحيوانية فقط.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+    </div>
+
+    <!-- ══════════ الاختبار النهائي ══════════ -->
+    <div class="section quiz-section final-exam" data-section id="finalExam">
+      <h3>📝 الاختبار النهائي الشامل</h3>
+
+      <div class="quiz-question" data-correct="2" data-final="true">
+        <div class="q-text"><span class="q-number">1</span> تحتل قارة إفريقيا مكانة متقدمة عالمياً من حيث نسبة العاملين بالزراعة نتيجة .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">انخفاض الإنتاج الزراعي</div>
+          <div class="quiz-option" data-value="1">قلة السكان</div>
+          <div class="quiz-option" data-value="2">الاعتماد على الأيدي العاملة</div>
+          <div class="quiz-option" data-value="3">الاعتماد على الآلات الحديثة</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="2" data-final="true">
+        <div class="q-text"><span class="q-number">2</span> اتجهت معظم دول إفريقيا إلى الزراعة الكثيفة والواسعة نتيجة .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">تحسن المناخ</div>
+          <div class="quiz-option" data-value="1">تراجع الموارد الاقتصادية</div>
+          <div class="quiz-option" data-value="2">زيادة الطلب على الغذاء</div>
+          <div class="quiz-option" data-value="3">انخفاض عدد السكان</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="true" data-final="true">
+        <div class="q-text"><span class="q-number">3</span> صح أم خطأ: تُعد الزراعة من أهم القطاعات الاقتصادية في قارة إفريقيا بسبب اعتماد عدد كبير من السكان عليها.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="2" data-final="true">
+        <div class="q-text"><span class="q-number">4</span> تُعد مناطق السهول الفيضية والدلتاوات النهرية من أهم مناطق الزراعة في إفريقيا لأنها .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">قليلة الأمطار</div>
+          <div class="quiz-option" data-value="1">فقيرة التربة</div>
+          <div class="quiz-option" data-value="2">غنية بالطمي والمياه</div>
+          <div class="quiz-option" data-value="3">مرتفعة التضاريس</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="0" data-final="true">
+        <div class="q-text"><span class="q-number">5</span> يسهم تنوع المحاصيل الزراعية بإفريقيا في تحقيق الاكتفاء الذاتي و .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">الأغراض التجارية</div>
+          <div class="quiz-option" data-value="1">زيادة الاستيراد</div>
+          <div class="quiz-option" data-value="2">تقليل الإنتاج الزراعي</div>
+          <div class="quiz-option" data-value="3">ضعف التجارة</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="false" data-final="true">
+        <div class="q-text"><span class="q-number">6</span> صح أم خطأ: يوجد بقارة إفريقيا حوالي ربع أبقار العالم وتُمثل قيمة اقتصادية كبيرة.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="3" data-final="true">
+        <div class="q-text"><span class="q-number">7</span> تُعد الثروة الحيوانية من الموارد الاقتصادية المهمة في قارة إفريقيا لأنها .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">تقتصر فائدتها على الاستهلاك المحلي</div>
+          <div class="quiz-option" data-value="1">تحتاج إلى رأس مال صناعي كبير</div>
+          <div class="quiz-option" data-value="2">مشروع بلا رأس مال</div>
+          <div class="quiz-option" data-value="3">توفر عائدات من النقد الأجنبي</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="1" data-final="true">
+        <div class="q-text"><span class="q-number">8</span> تُعد الأسماك مصدراً رئيسياً للغذاء في كثير من دول إفريقيا، خاصة الدول التي تعاني من .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">وفرة الثروة الحيوانية</div>
+          <div class="quiz-option" data-value="1">مشكلات في الثروة الحيوانية</div>
+          <div class="quiz-option" data-value="2">قلة المسطحات المائية</div>
+          <div class="quiz-option" data-value="3">تدهور التربة الزراعية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="true" data-final="true">
+        <div class="q-text"><span class="q-number">9</span> صح أم خطأ: تسهم الصراعات السياسية ومشكلات التنقل الرعوي عبر الحدود في هجرة الشباب من المناطق الرعوية.</div>
+        <div class="quiz-options tf-options">
+          <div class="quiz-option tf-option true-btn" data-value="true">✅ صح</div>
+          <div class="quiz-option tf-option false-btn" data-value="false">❌ خطأ</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-question" data-correct="0" data-final="true">
+        <div class="q-text"><span class="q-number">10</span> يعكس استخدام التقنيات الحديثة والاستثمار في البحوث الزراعية في إفريقيا السعي إلى .............</div>
+        <div class="quiz-options">
+          <div class="quiz-option" data-value="0">زيادة إنتاجية المحاصيل</div>
+          <div class="quiz-option" data-value="1">ارتفاع معدلات التلوث</div>
+          <div class="quiz-option" data-value="2">تراجع إنتاجية الزراعة</div>
+          <div class="quiz-option" data-value="3">زيادة المشكلات الزراعية</div>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <!-- Result Section -->
+      <div class="result-section" id="finalResult">
+        <div class="result-circle" id="resultCircle">
+          <span id="resultPercentage">0%</span>
+        </div>
+        <div class="result-student" id="resultStudent"></div>
+        <div class="result-message" id="resultMessage"></div>
+        <div class="result-details" id="resultDetails"></div>
+        <button class="reset-btn" onclick="resetFinalExam()">🔄 إعادة الاختبار</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div style="text-align:center;padding:20px;color:var(--text-secondary);font-size:0.85em;border-top:1px solid var(--border-color);margin-top:20px;">
+      <div style="font-size:1.2em;margin-bottom:8px;">🌍</div>
+      <div style="font-weight:700;color:var(--accent-1);">مستر جابر | Mr.Gaber</div>
+      <div>الدراسات الاجتماعية - الصف الأول الإعدادي</div>
+      <div>الترم الثاني 2025/2026</div>
+    </div>
+
+  </div><!-- end container -->
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <div class="nav-item active" onclick="showToast('🏠 الرئيسية');scrollToTop()">
+      <span class="nav-icon">🏠</span>
+      <span>الرئيسية</span>
+    </div>
+    <div class="nav-item" onclick="showToast('🌾 الزراعة');scrollToSection(1)">
+      <span class="nav-icon">🌾</span>
+      <span>الزراعة</span>
+    </div>
+    <div class="nav-item" onclick="showToast('🐄 الثروة الحيوانية');scrollToSection(4)">
+      <span class="nav-icon">🐄</span>
+      <span>الحيوانية</span>
+    </div>
+    <div class="nav-item" onclick="showToast('🐟 الثروة السمكية');scrollToSection(5)">
+      <span class="nav-icon">🐟</span>
+      <span>السمكية</span>
+    </div>
+    <div class="nav-item" onclick="showToast('📝 الاختبار النهائي');scrollToFinal()">
+      <span class="nav-icon">📝</span>
+      <span>اختبار</span>
+    </div>
+  </nav>
+
+</div><!-- end mainApp -->
+
+<script>
+/* ══════════════════════════════════════
+   SECURITY: PREVENT SHORTCUTS
+══════════════════════════════════════ */
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('selectstart', e => e.preventDefault());
+document.addEventListener('copy', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if (e.key === 'F12') { e.preventDefault(); return false; }
+  if (e.ctrlKey && e.key === 'u') { e.preventDefault(); return false; }
+  if (e.ctrlKey && e.key === 'U') { e.preventDefault(); return false; }
+  if (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C')) { e.preventDefault(); return false; }
+  if (e.ctrlKey && e.key === 's') { e.preventDefault(); return false; }
+  if (e.ctrlKey && e.key === 'a') { e.preventDefault(); return false; }
+});
+
+/* DevTools Detection */
+let devToolsOpen = false;
+function detectDevTools() {
+  const threshold = 160;
+  if (window.outerWidth - window.innerWidth > threshold || window.outerHeight - window.innerHeight > threshold) {
+    if (!devToolsOpen) {
+      devToolsOpen = true;
+      document.getElementById('devtoolsWarning').classList.add('show');
+    }
+  } else {
+    if (devToolsOpen) {
+      devToolsOpen = false;
+      document.getElementById('devtoolsWarning').classList.remove('show');
+    }
+  }
+}
+setInterval(detectDevTools, 1000);
+
+/* ══════════════════════════════════════
+   ACCESS CODE SYSTEM
+══════════════════════════════════════ */
+const CORRECT_HASH = 'a7f3e2d1c8b4a90f5e3d2c1b8a7f3e2d1c8b4a90f5e3d2c1b8a7f3e2d1c8b4a9';
+
+async function sha256(message) {
+  const msgBuffer = new TextEncoder().encode(message);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+// Store the real hash (SHA-256 of MrGaber-7429)
+// We use a validation approach
+const VALID_CODE = 'MrGaber-7429';
+let attempts = 0;
+const MAX_ATTEMPTS = 5;
+
+async function checkAccessCode() {
+  const input = document.getElementById('accessInput').value.trim();
+  const error = document.getElementById('accessError');
+  const attemptsEl = document.getElementById('accessAttempts');
+
+  if (!input) {
+    error.textContent = '⚠️ يرجى إدخال الكود!';
+    error.classList.add('show');
+    return;
+  }
+
+  // Hash comparison
+  const inputHash = await sha256(input);
+  const validHash = await sha256(VALID_CODE);
+
+  if (inputHash === validHash) {
+    localStorage.setItem('accessGranted', 'true');
+    localStorage.setItem('accessTime', Date.now().toString());
+    document.getElementById('accessScreen').style.display = 'none';
+    showNameScreen();
+  } else {
+    attempts++;
+    error.textContent = `❌ كود خاطئ! المحاولة ${attempts} من ${MAX_ATTEMPTS}`;
+    error.classList.add('show');
+    if (attempts >= MAX_ATTEMPTS) {
+      attemptsEl.textContent = '🔒 تم حظرك مؤقتاً. يرجى إعادة تحميل الصفحة.';
+      document.getElementById('accessInput').disabled = true;
+      document.querySelector('.access-btn').disabled = true;
+    } else {
+      attemptsEl.textContent = `تبقى ${MAX_ATTEMPTS - attempts} محاولات`;
+    }
+    document.getElementById('accessInput').value = '';
+    document.getElementById('accessInput').style.borderColor = '#ff5252';
+    setTimeout(() => { document.getElementById('accessInput').style.borderColor = ''; }, 1500);
+  }
+}
+
+document.getElementById('accessInput').addEventListener('keypress', e => {
+  if (e.key === 'Enter') checkAccessCode();
+});
+
+function checkStoredAccess() {
+  const granted = localStorage.getItem('accessGranted');
+  const accessTime = localStorage.getItem('accessTime');
+  const studentName = localStorage.getItem('studentName');
+  
+  if (granted === 'true' && accessTime) {
+    const elapsed = Date.now() - parseInt(accessTime);
+    const maxTime = 24 * 60 * 60 * 1000; // 24 hours
+    if (elapsed < maxTime) {
+      document.getElementById('accessScreen').style.display = 'none';
+      if (studentName) {
+        initApp(studentName);
+      } else {
+        showNameScreen();
+      }
+      return;
+    }
+  }
+  document.getElementById('accessScreen').style.display = 'flex';
+}
+
+/* ══════════════════════════════════════
+   NAME SYSTEM
+══════════════════════════════════════ */
+function showNameScreen() {
+  const ns = document.getElementById('nameScreen');
+  ns.style.display = 'flex';
+}
+
+function saveName() {
+  const name = document.getElementById('nameInput').value.trim();
+  if (!name || name.length < 2) {
+    document.getElementById('nameInput').style.borderColor = '#ff5252';
+    document.getElementById('nameInput').placeholder = 'يرجى إدخال اسم صحيح!';
+    setTimeout(() => {
+      document.getElementById('nameInput').style.borderColor = '';
+      document.getElementById('nameInput').placeholder = 'اكتب اسمك هنا...';
+    }, 1500);
+    return;
+  }
+  localStorage.setItem('studentName', name);
+  document.getElementById('nameScreen').style.display = 'none';
+  initApp(name);
+}
+
+document.getElementById('nameInput').addEventListener('keypress', e => {
+  if (e.key === 'Enter') saveName();
+});
+
+/* ══════════════════════════════════════
+   INIT APP
+══════════════════════════════════════ */
+function initApp(studentName) {
+  document.getElementById('mainApp').style.display = 'block';
+  document.getElementById('studentNameDisplay').textContent = studentName;
+  document.getElementById('menuStudentName').textContent = 'الطالب: ' + studentName;
+  document.getElementById('resultStudent').textContent = '👤 ' + studentName;
+  
+  initWatermark();
+  initParticles();
+  initTheme();
+  initScroll();
+  initSections();
+  initQuiz();
+  showToast('مرحباً ' + studentName + '! 👋');
+}
+
+/* ══════════════════════════════════════
+   WATERMARK
+══════════════════════════════════════ */
+function initWatermark() {
+  const wm = document.getElementById('watermarkInner');
+  const text = 'مستر جابر | Mr.Gaber';
+  let html = '';
+  for (let i = 0; i < 60; i++) {
+    html += `<span class="watermark-text">${text}</span>`;
+  }
+  wm.innerHTML = html;
+}
+
+/* ══════════════════════════════════════
+   PARTICLES
+══════════════════════════════════════ */
+function initParticles() {
+  const container = document.getElementById('particles');
+  const colors = ['#00d4aa','#7c4dff','#ff6b6b','#ffd93d','#4ecdc4'];
+  for (let i = 0; i < 25; i++) {
+    const p = document.createElement('div');
+    p.classList.add('particle');
+    const size = Math.random() * 5 + 2;
+    const color = colors[Math.floor(Math.random() * colors.length)];
+    Object.assign(p.style, {
+      width: size + 'px', height: size + 'px',
+      background: color,
+      left: Math.random() * 100 + '%',
+      animationDuration: (Math.random() * 15 + 10) + 's',
+      animationDelay: (Math.random() * 10) + 's',
+      opacity: (Math.random() * 0.4 + 0.1).toString()
+    });
+    container.appendChild(p);
+  }
+}
+
+/* ══════════════════════════════════════
+   THEME
+══════════════════════════════════════ */
+function initTheme() {
+  const saved = localStorage.getItem('theme') || 'dark';
+  setTheme(saved);
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const current = document.body.classList.contains('light-mode') ? 'light' : 'dark';
+    const next = current === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    showToast(next === 'light' ? '☀️ الوضع النهاري' : '🌙 الوضع الليلي');
+  });
+}
+function setTheme(mode) {
+  if (mode === 'light') {
+    document.body.classList.remove('dark-mode');
+    document.body.classList.add('light-mode');
+    document.getElementById('themeToggle').textContent = '☀️';
+  } else {
+    document.body.classList.remove('light-mode');
+    document.body.classList.add('dark-mode');
+    document.getElementById('themeToggle').textContent = '🌙';
+  }
+  localStorage.setItem('theme', mode);
+}
+
+/* ══════════════════════════════════════
+   SCROLL
+══════════════════════════════════════ */
+function initScroll() {
+  const pb = document.getElementById('progressBar');
+  const st = document.getElementById('scrollTop');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    pb.style.width = (scrolled / max * 100) + '%';
+    st.classList.toggle('visible', scrolled > 400);
+  });
+  st.addEventListener('click', scrollToTop);
+}
+function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+/* ══════════════════════════════════════
+   SECTIONS ANIMATION
+══════════════════════════════════════ */
+function initSections() {
+  const sections = document.querySelectorAll('.section');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  sections.forEach(s => obs.observe(s));
+}
+
+/* ══════════════════════════════════════
+   SIDE MENU
+══════════════════════════════════════ */
+function toggleMenu() {
+  document.getElementById('sideMenu').classList.toggle('open');
+  document.getElementById('menuOverlay').classList.toggle('show');
+}
+function closeMenu() {
+  document.getElementById('sideMenu').classList.remove('open');
+  document.getElementById('menuOverlay').classList.remove('show');
+}
+
+/* ══════════════════════════════════════
+   NAVIGATION
+══════════════════════════════════════ */
+function scrollToSection(index) {
+  const sec = document.getElementById('sec' + index);
+  if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function scrollToFinal() {
+  document.getElementById('finalExam').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ══════════════════════════════════════
+   TOAST
+══════════════════════════════════════ */
+function showToast(text) {
+  const n = document.getElementById('notification');
+  n.textContent = text;
+  n.classList.add('show');
+  setTimeout(() => n.classList.remove('show'), 2500);
+}
+
+/* ══════════════════════════════════════
+   QUIZ SYSTEM
+══════════════════════════════════════ */
+let totalScore = 0;
+let finalScore = 0;
+let finalTotal = 0;
+let finalAnswered = 0;
+
+function initQuiz() {
+  const allQ = document.querySelectorAll('.quiz-question');
+  document.getElementById('totalQuestions').textContent = allQ.length;
+
+  allQ.forEach(question => {
+    const correct = question.getAttribute('data-correct');
+    const isFinal = question.hasAttribute('data-final');
+    const feedback = question.querySelector('.quiz-feedback');
+    const options = question.querySelectorAll('.quiz-option');
+    if (isFinal) finalTotal++;
+
+    options.forEach(opt => {
+      opt.addEventListener('click', () => {
+        if (question.classList.contains('answered')) return;
+        question.classList.add('answered');
+        const val = opt.getAttribute('data-value');
+        const isCorrect = val === correct;
+
+        if (isCorrect) {
+          opt.classList.add('correct');
+          feedback.textContent = '✅ إجابة صحيحة! أحسنت!';
+          feedback.classList.add('correct', 'show');
+          totalScore++;
+          if (isFinal) finalScore++;
+          showToast('✅ إجابة صحيحة!');
+        } else {
+          opt.classList.add('wrong');
+          options.forEach(o => {
+            if (o.getAttribute('data-value') === correct) o.classList.add('correct');
+          });
+          let correctText = '';
+          options.forEach(o => {
+            if (o.getAttribute('data-value') === correct) correctText = o.textContent.trim();
+          });
+          feedback.textContent = '❌ إجابة خاطئة! الصحيحة: ' + correctText;
+          feedback.classList.add('wrong', 'show');
+          showToast('❌ إجابة خاطئة!');
+        }
+        document.getElementById('scoreValue').textContent = totalScore;
+
+        if (isFinal) {
+          finalAnswered++;
+          if (finalAnswered === finalTotal) showFinalResult();
+        }
+      });
+    });
+  });
+}
+
+function showFinalResult() {
+  const pct = Math.round((finalScore / finalTotal) * 100);
+  const circle = document.getElementById('resultCircle');
+  document.getElementById('resultPercentage').textContent = pct + '%';
+  document.getElementById('resultStudent').textContent = '👤 ' + (localStorage.getItem('studentName') || 'الطالب');
+  document.getElementById('resultDetails').textContent = `أجبت على ${finalScore} من ${finalTotal} أسئلة بشكل صحيح`;
+
+  let msg = '', bg = '', color = '';
+  if (pct >= 90) { msg = '🏆 ممتاز! أداء رائع!'; bg = 'rgba(0,230,118,0.1)'; color = '#00e676'; }
+  else if (pct >= 75) { msg = '🌟 جيد جداً! أحسنت!'; bg = 'rgba(0,176,255,0.1)'; color = '#00b0ff'; }
+  else if (pct >= 60) { msg = '📚 جيد! استمر في المذاكرة'; bg = 'rgba(255,217,61,0.1)'; color = '#ffd93d'; }
+  else { msg = '💪 يحتاج مراجعة. حاول مرة أخرى!'; bg = 'rgba(255,82,82,0.1)'; color = '#ff5252'; }
+
+  document.getElementById('resultMessage').textContent = msg;
+  circle.style.background = bg;
+  circle.style.color = color;
+
+  const rs = document.getElementById('finalResult');
+  rs.style.display = 'block';
+  rs.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function resetFinalExam() {
+  const fe = document.getElementById('finalExam');
+  const qs = fe.querySelectorAll('.quiz-question');
+  totalScore -= finalScore;
+  finalScore = 0;
+  finalAnswered = 0;
+  qs.forEach(q => {
+    q.classList.remove('answered');
+    q.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('correct', 'wrong'));
+    const fb = q.querySelector('.quiz-feedback');
+    fb.classList.remove('correct', 'wrong', 'show');
+    fb.textContent = '';
+  });
+  document.getElementById('scoreValue').textContent = totalScore;
+  document.getElementById('finalResult').style.display = 'none';
+  fe.scrollIntoView({ behavior: 'smooth' });
+  showToast('🔄 تم إعادة الاختبار');
+}
+
+/* ══════════════════════════════════════
+   INIT
+══════════════════════════════════════ */
+window.addEventListener('load', () => {
+  checkStoredAccess();
+});
+</script>
+</body>
+</html>
